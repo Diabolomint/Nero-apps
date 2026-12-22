@@ -1,0 +1,33 @@
+---
+layout: default
+app: panoplie-plus
+title: Panoplie+
+description: Calcule le meilleur stuff pour ton niveau et tes éléments, hors ligne. Application non officielle.
+---
+{% assign a = site.data.applications | where: "slug", page.app | first %}
+<section class="ouverture">
+  <div>
+    {% include icone-panoplie-plus.html %}
+    <h1>Panoplie+</h1>
+    <p class="chapeau">Choisis ton niveau, tes éléments, tes PA et tes PM. L’application calcule le stuff qui maximise tes dégâts, hors ligne.</p>
+    <p class="mention">{{ a.mention }}</p>
+    <p class="actions">{% include bouton-play.html app=a %} <span class="android">{{ a.android }}</span></p>
+  </div>
+  <div class="dessin">{% include illustrations/panoplie-plus.html %}</div>
+</section>
+<section class="faits">
+  <h2>Ce que fait l’application</h2>
+  <dl>
+    <div><dt>Chercher parmi tout l’équipement</dt><dd>Objets et panoplies, Dracorunes, exo, runes, et si tu veux trophées et prysmaradites.</dd></div>
+    <div><dt>Respecter tes minimums</dt><dd>PA, PM, critique, résistances, tacle, fuite : fixe un minimum ou un maximum, le calcul s’y tient.</dd></div>
+    <div><dt>Imposer ou exclure un objet</dt><dd>Touche un emplacement du mannequin pour garder un objet, ou pour écarter celui que tu n’as pas.</dd></div>
+    <div><dt>Voir les dégâts de tes sorts</dt><dd>Les sorts de ta classe sont recalculés avec le stuff trouvé.</dd></div>
+    <div><dt>Comparer les alternatives</dt><dd>Pour chaque objet, le meilleur stuff sans lui et ce que tu perds.</dd></div>
+    <div><dt>Garder tes stuffs</dt><dd>Huit emplacements de sauvegarde, conservés dans le téléphone.</dd></div>
+  </dl>
+</section>
+<section class="donnees">
+  <h2>Tout reste dans le téléphone</h2>
+  <p>Panoplie+ n’a pas accès à Internet et ne demande aucune autorisation. Un calcul prend de 1 à 3 minutes selon le téléphone. Les données du jeu sont celles de la version installée.</p>
+  <p class="actions"><a class="bouton" href="{{ '/panoplie-plus/confidentialite/' | relative_url }}">Règles de confidentialité</a></p>
+</section>

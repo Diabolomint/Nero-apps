@@ -1,0 +1,32 @@
+---
+layout: default
+app: family-plus
+title: Family+
+description: Des compteurs partagés en direct entre les membres d’un groupe. Sans compte et sans publicité.
+---
+{% assign a = site.data.applications | where: "slug", page.app | first %}
+<section class="ouverture">
+  <div>
+    {% include icone-family-plus.html %}
+    <h1>Family+</h1>
+    <p class="chapeau">Créez un groupe, donnez son code, et chacun voit et modifie les mêmes compteurs en direct.</p>
+    <p class="actions">{% include bouton-play.html app=a %} <span class="android">{{ a.android }}</span></p>
+  </div>
+  <div class="dessin">{% include illustrations/family-plus.html %}</div>
+</section>
+<section class="faits">
+  <h2>Ce que fait l’application</h2>
+  <dl>
+    <div><dt>Rejoindre avec un code</dt><dd>Un prénom et le code du groupe suffisent. Il n’y a ni inscription, ni mot de passe.</dd></div>
+    <div><dt>Compter à plusieurs</dt><dd>Deux personnes qui appuient en même temps comptent toutes les deux. Hors ligne, les clics partent au retour du réseau.</dd></div>
+    <div><dt>Savoir qui a fait quoi</dt><dd>L’historique garde les clics avec leur auteur et leur date. Chacun peut annuler les siens.</dd></div>
+    <div><dt>Repartir de zéro</dt><dd>Chaque jour, chaque lundi ou le 1er du mois, automatiquement. L’ancien total reste dans l’historique.</dd></div>
+    <div><dt>Être prévenu</dt><dd>Une notification par groupe signale les changements, vérifiés toutes les 15 minutes environ.</dd></div>
+    <div><dt>Garder la main</dt><dd>L’administrateur renomme, remet à zéro et supprime les compteurs, et peut retirer un membre.</dd></div>
+  </dl>
+</section>
+<section class="donnees">
+  <h2>Vos données</h2>
+  <p>Family+ enregistre le prénom que vous choisissez, vos groupes et leurs compteurs, pour les partager avec les membres du groupe. Rien d’autre ne vous est demandé.</p>
+  <p class="actions"><a class="bouton" href="{{ '/family-plus/confidentialite/' | relative_url }}">Règles de confidentialité</a> <a href="{{ '/family-plus/supprimer-mes-donnees/' | relative_url }}">Supprimer mes données</a></p>
+</section>

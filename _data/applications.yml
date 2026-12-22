@@ -1,0 +1,17 @@
+# Une entrée par application, dans l'ordre d'affichage de l'accueil.
+# publiee : passer à true quand l'application est en ligne ; le lien Google Play apparaît alors partout.
+
+- slug: family-plus
+  nom: Family+
+  paquet: fr.familyplus.app
+  publiee: false
+  resume: Des compteurs partagés en direct entre les membres d’un groupe.
+  android: Android 7.0 ou plus récent
+
+- slug: panoplie-plus
+  nom: Panoplie+
+  paquet: fr.panoplieplus.app
+  publiee: false
+  resume: Le meilleur stuff pour ton niveau et tes éléments, calculé dans le téléphone.
+  mention: Application non officielle, sans lien avec Ankama. DOFUS est une marque d’Ankama.
+  android: Android 8 ou plus récent

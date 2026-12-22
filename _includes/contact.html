@@ -1,0 +1,1 @@
+{% if site.email != "" %}<a href="mailto:{{ site.email }}{% if include.sujet %}?subject={{ include.sujet | url_encode | replace: '+', '%20' }}{% endif %}">{{ site.email }}</a>{% else %}<mark>adresse e-mail à venir</mark>{% endif %}

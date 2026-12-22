@@ -1,0 +1,13 @@
+<div class="compteurs" role="group" aria-label="Exemple de groupe Family+ : essayez les boutons">
+  <p class="groupe"><b>Maison</b><span>Code : K7MP42XQ</span></p>
+  {% assign lignes = "Repas,12,Léa|Vaisselle,8,Karim|Sortie du chien,5,Jeanne" | split: "|" %}
+  {% for l in lignes %}{% assign c = l | split: "," %}
+  <div class="compteur">
+    <p><b>{{ c[0] }}</b><small>Dernière modification&nbsp;:&nbsp;<span class="qui">{{ c[2] }}</span></small></p>
+    <button type="button" data-pas="-1" aria-label="Retirer 1 à {{ c[0] }}">−</button>
+    <output>{{ c[1] }}</output>
+    <button type="button" data-pas="1" aria-label="Ajouter 1 à {{ c[0] }}">+</button>
+  </div>
+  {% endfor %}
+</div>
+<script src="{{ '/assets/compteurs.js' | relative_url }}" defer></script>

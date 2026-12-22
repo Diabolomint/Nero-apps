@@ -1,0 +1,16 @@
+# Réglages du site. Tout ce qui change souvent est ici ou dans _data/applications.yml.
+
+title: Nero
+description: Des applications Android en français, sans publicité et sans compte.
+
+# Adresse e-mail publique, reprise sur toutes les pages (exigée par Google Play).
+email: ulrich497@gmail.com
+
+# Date affichée en haut des règles de confidentialité : à changer quand leur texte change.
+maj_confidentialite: 22 décembre 2026
+
+lang: fr
+url: https://diabolomint.github.io
+baseurl: /Nero-apps   # respecter la majuscule du dépôt
+
+exclude: [README.md]

@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<div class="accroche">
+  <h1>Des applications Android sans publicité et sans compte.</h1>
+</div>
+<div class="vitrine">
+{% for a in site.data.applications %}
+{% capture icone %}icone-{{ a.slug }}.html{% endcapture %}{% capture dessin %}illustrations/{{ a.slug }}.html{% endcapture %}
+<section class="panneau {{ a.slug }}">
+  <div class="dessin">{% include {{ dessin }} %}</div>
+  <div class="legende">
+    {% include {{ icone }} %}
+    <div>
+      <h2><a href="{{ a.slug | prepend: '/' | append: '/' | relative_url }}">{{ a.nom }}</a></h2>
+      <p>{{ a.resume }}</p>
+      {% if a.mention %}<p class="mention">{{ a.mention }}</p>{% endif %}
+      <p class="actions"><a class="bouton" href="{{ a.slug | prepend: '/' | append: '/' | relative_url }}">Découvrir {{ a.nom }}</a> {% include bouton-play.html app=a %}</p>
+    </div>
+  </div>
+</section>
+{% endfor %}
+</div>

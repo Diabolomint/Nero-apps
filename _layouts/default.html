@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/icone.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/assets/polices/hanken-grotesk.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body{% if page.app %} class="{{ page.app }}"{% endif %}>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <a class="marque" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Applications">
+      {% for a in site.data.applications %}<a href="{{ a.slug | prepend: '/' | append: '/' | relative_url }}"{% if page.app == a.slug %} aria-current="true"{% endif %}>{{ a.nom }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main id="contenu">
+{% comment %} Espaces insécables devant « : » et « ; » {% endcomment %}{{ content | replace: " : ", "&nbsp;: " | replace: " ;", "&nbsp;;" }}
+  </main>
+  <footer class="pied">
+    <div>
+      <p class="marque">{{ site.title }}</p>
+      <p>{% include contact.html %}</p>
+    </div>
+    {% for a in site.data.applications %}
+    <div>
+      <p class="titre">{{ a.nom }}</p>
+      <a href="{{ a.slug | prepend: '/' | append: '/' | relative_url }}">Présentation</a>
+      <a href="{{ a.slug | prepend: '/' | append: '/confidentialite/' | relative_url }}">Confidentialité</a>
+      {% if a.slug == 'family-plus' %}<a href="{{ '/family-plus/supprimer-mes-donnees/' | relative_url }}">Supprimer mes données</a>{% endif %}
+    </div>
+    {% endfor %}
+    <div>
+      <p class="titre">Le site</p>
+      <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a>
+    </div>
+    <p class="note">Panoplie+ est une application non officielle, sans lien avec Ankama. DOFUS est une marque d’Ankama. Google Play et Android sont des marques de Google LLC.</p>
+  </footer>
+</body>
+</html>
