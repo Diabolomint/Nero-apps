@@ -4,14 +4,14 @@
 - slug: family-plus
   nom: Family+
   paquet: fr.familyplus.app
-  publiee: false
+  publiee: true
   resume: Des compteurs partagés en direct entre les membres d’un groupe.
   android: Android 7.0 ou plus récent
 
 - slug: panoplie-plus
   nom: Panoplie+
   paquet: fr.panoplieplus.app
-  publiee: false
+  publiee: true
   resume: Le meilleur stuff pour ton niveau et tes éléments, calculé dans le téléphone.
   mention: Application non officielle, sans lien avec Ankama. DOFUS est une marque d’Ankama.
   android: Android 8 ou plus récent
