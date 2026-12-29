@@ -1,6 +1,6 @@
 # Réglages du site. Tout ce qui change souvent est ici ou dans _data/applications.yml.
 
-title: Nero
+title: Nero Apps Studio
 description: Des applications Android en français, sans publicité et sans compte.
 
 # Adresse e-mail publique, reprise sur toutes les pages (exigée par Google Play).

@@ -6,7 +6,7 @@ description: Panoplie+ ne collecte et ne partage aucune donnée. Tout reste dans
 permalink: /panoplie-plus/confidentialite/
 date_maj: true
 ---
-Ces règles s’appliquent à l’application Android **Panoplie+** (`fr.panoplieplus.app`), éditée par **{% include editeur.html %}**. C’est une application non officielle de calcul d’équipement pour un jeu de rôle en ligne, sans lien avec son éditeur.
+Ces règles s’appliquent à l’application Android **Panoplie+** (`fr.panoplieplus.app`), éditée par **{% include editeur.html %}** ({{ site.title }}). C’est une application non officielle de calcul d’équipement pour un jeu de rôle en ligne, sans lien avec son éditeur.
 
 ## Aucune donnée collectée
 

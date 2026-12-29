@@ -1,12 +1,12 @@
 ---
 layout: texte
 title: Mentions légales
-description: Éditeur, hébergeur et données personnelles du site de Nero.
+description: Éditeur, hébergeur et données personnelles du site de Nero Apps Studio.
 permalink: /mentions-legales/
 ---
 ## Éditeur
 
-{% assign o = site.organisation %}Le site et les applications Nero sont édités par :
+{% assign o = site.organisation %}Le site et les applications Nero Apps Studio sont édités par :
 
 **{{ o.nom }}**{% if o.forme != "" %}<br>
 {{ o.forme }}{% endif %}{% if o.adresse != "" %}<br>

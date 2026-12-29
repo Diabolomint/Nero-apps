@@ -1,4 +1,4 @@
-# Site des applications Nero
+# Site de Nero Apps Studio
 
 Site public : https://diabolomint.github.io/Nero-apps/
 

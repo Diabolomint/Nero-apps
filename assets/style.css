@@ -14,8 +14,8 @@ mark { background: #ffe37a; color: #0b0b0c; padding: 0 .3em; }
 .evitement:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 1; }
 
 .entete { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px var(--marge); }
-.marque { font-weight: 850; font-size: 24px; letter-spacing: -.04em; text-decoration: none; }
-.entete nav { display: flex; gap: clamp(14px, 3vw, 28px); }
+.marque { font-weight: 850; font-size: clamp(19px, 5vw, 24px); line-height: 1.1; letter-spacing: -.04em; text-decoration: none; }
+.entete nav { display: flex; flex: none; gap: clamp(14px, 3vw, 28px); }
 .entete nav a { padding: 10px 0; text-decoration: none; font-weight: 550; }
 .entete nav a:hover, .entete nav [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
 
