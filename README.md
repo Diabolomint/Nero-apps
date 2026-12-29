@@ -23,6 +23,7 @@ GitHub Pages reconstruit le site à chaque envoi sur `main`. Il n'y a rien à in
 | Pour changer | Fichier |
 |---|---|
 | L'adresse e-mail, la date des règles de confidentialité | `_config.yml` |
+| Le nom de l'organisation, son adresse, son SIREN, la balise de la Search Console | `_config.yml` |
 | Une application (résumé, publiée ou non) | `_data/applications.yml` |
 | La page d'une application | `family-plus/index.html`, `panoplie-plus/index.html` |
 | Les règles de confidentialité | `*/confidentialite.md` |

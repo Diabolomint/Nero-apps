@@ -5,7 +5,7 @@ title: Supprimer vos données Family+
 description: Comment faire effacer vos données de l’application Family+, avec ou sans l’application.
 permalink: /family-plus/supprimer-mes-donnees/
 ---
-Cette page concerne l’application **Family+**, éditée par **Nero**.
+Cette page concerne l’application **Family+**, éditée par **{% include editeur.html %}**.
 
 ## Sans l’application
 

@@ -6,6 +6,22 @@ description: Des applications Android en français, sans publicité et sans comp
 # Adresse e-mail publique, reprise sur toutes les pages (exigée par Google Play).
 email: ulrich497@gmail.com
 
+# Organisation qui édite le site et les applications. Tout ce qui est écrit ici est PUBLIC.
+# Tant que « nom » est vide, le site garde l'ancienne mention (particulier, sous le nom Nero).
+# Reprendre exactement le nom et l'adresse du D-U-N-S. Une ligne laissée vide n'est pas affichée.
+organisation:
+  nom: ""
+  forme: ""         # par exemple : Entrepreneur individuel, SASU au capital de 1 000 €
+  adresse: ""       # sur une seule ligne
+  siren: ""         # par exemple : 123 456 789
+  registre: ""      # par exemple : RCS Paris 123 456 789
+  tva: ""           # numéro de TVA intracommunautaire, s'il y en a un
+  telephone: ""
+  directeur: ""     # directeur ou directrice de la publication
+
+# Code de la Search Console (propriété « Préfixe de l'URL ») : seulement la valeur de content="…".
+google_site_verification: ""
+
 # Date affichée en haut des règles de confidentialité : à changer quand leur texte change.
 maj_confidentialite: 22 décembre 2026
 

@@ -6,7 +6,7 @@ description: Les données que Family+ enregistre, pourquoi, combien de temps, et
 permalink: /family-plus/confidentialite/
 date_maj: true
 ---
-Ces règles s’appliquent à l’application Android **Family+** (`fr.familyplus.app`), éditée par **Nero**, responsable du traitement des données. Contact : {% include contact.html sujet="Family+ : confidentialité" %}.
+Ces règles s’appliquent à l’application Android **Family+** (`fr.familyplus.app`), éditée par **{% include editeur.html %}**, responsable du traitement des données. Contact : {% include contact.html sujet="Family+ : confidentialité" %}.
 
 ## Les données enregistrées
 
