@@ -15,7 +15,7 @@ organisation:
   siren: 134 508 779
   registre: ""      # par exemple : RCS Créteil 123 456 789
   tva: ""           # numéro de TVA intracommunautaire, s'il y en a un
-  telephone: ""
+  telephone: 06 19 70 22 70
   directeur: ""     # directeur ou directrice de la publication
 
 # Code de la Search Console (propriété « Préfixe de l'URL ») : seulement la valeur de content="…".
