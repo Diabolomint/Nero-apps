@@ -6,7 +6,7 @@ permalink: /mentions-legales/
 ---
 ## Éditeur
 
-{% assign o = site.organisation %}{% if o.nom != "" %}Ce site et les applications qu’il présente sont édités par :
+{% assign o = site.organisation %}Le site et les applications Nero sont édités par :
 
 **{{ o.nom }}**{% if o.forme != "" %}<br>
 {{ o.forme }}{% endif %}{% if o.adresse != "" %}<br>
@@ -18,8 +18,6 @@ Téléphone : {{ o.telephone }}{% endif %}<br>
 E-mail : {% include contact.html %}
 
 {% if o.directeur != "" %}Direction de la publication : {{ o.directeur }}{% endif %}
-{% else %}Ce site est édité à titre non professionnel par un particulier, sous le nom **Nero**. Contact : {% include contact.html %}.
-{% endif %}
 ## Hébergeur
 
 GitHub, Inc.<br>

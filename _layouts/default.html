@@ -30,7 +30,7 @@
   <footer class="pied">
     <div>
       <p class="marque">{{ site.title }}</p>
-      {% if site.organisation.nom != "" and site.organisation.nom != site.title %}<p>Édité par {{ site.organisation.nom }}</p>{% endif %}
+      <p>Édité par {{ site.organisation.nom }}</p>
       <p>{% include contact.html %}</p>
     </div>
     {% for a in site.data.applications %}
