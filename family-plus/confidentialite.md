@@ -17,6 +17,7 @@ Ces règles s’appliquent à l’application Android **Family+** (`fr.familyplu
 | Le nom des compteurs et leurs totaux | Partager les compteurs | Les membres du groupe |
 | L’image du groupe, si un administrateur en choisit une | Reconnaître le groupe | Toute personne qui a le code du groupe |
 | L’historique : chaque clic, sa date et son auteur | Montrer qui a fait quoi et permettre d’annuler | Les membres du groupe |
+| Le fuseau horaire du téléphone (par exemple Europe/Paris), si un administrateur programme une remise à zéro automatique | Remettre le compteur à zéro à minuit, heure de cet administrateur | Les membres du groupe, techniquement |
 | Un identifiant anonyme créé au hasard pour votre téléphone | Reconnaître vos clics et protéger l’accès aux groupes | Les membres, techniquement ; il ne révèle pas votre identité |
 | La date à laquelle vous avez rejoint un groupe | Trouver le prochain administrateur si le dernier s’en va | Les membres du groupe |
 
