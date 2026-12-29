@@ -14,6 +14,7 @@ GitHub Pages reconstruit le site à chaque envoi sur `main`. Il n'y a rien à in
 |---|---|---|
 | Site web | `…/Nero-apps/family-plus/` | `…/Nero-apps/panoplie-plus/` |
 | Règles de confidentialité | `…/Nero-apps/family-plus/confidentialite/` | `…/Nero-apps/panoplie-plus/confidentialite/` |
+| Conditions d’utilisation | `…/Nero-apps/family-plus/conditions/` | sans objet |
 | Suppression des données | `…/Nero-apps/family-plus/supprimer-mes-donnees/` | sans objet |
 
 `…` = `https://diabolomint.github.io`. Ne pas renommer le dépôt ensuite : ces adresses changeraient.

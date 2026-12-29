@@ -31,10 +31,10 @@ L’effacement est immédiat et définitif.
 - les données gardées sur votre téléphone, si vous passez par l’application ;
 - les groupes où vous êtes seul, avec leurs compteurs et leur historique.
 
-Si vous administrez un groupe où il reste du monde, le membre le plus ancien prend votre place.
+Si vous étiez le seul administrateur d’un groupe où il reste du monde, le membre le plus ancien prend votre place.
 
 ## Ce qui est conservé
 
-Les totaux et l’historique des clics restent visibles pour les autres membres, sans votre prénom. Ils portent seulement l’identifiant anonyme créé au hasard pour votre téléphone. Ils disparaissent quand le compteur ou le groupe est supprimé.
+L’image du groupe, les totaux et l’historique des clics restent visibles pour les autres membres, sans votre prénom. L’historique porte seulement l’identifiant anonyme créé au hasard pour votre téléphone. Ils disparaissent quand le compteur ou le groupe est supprimé.
 
 Pour en savoir plus, lisez les [règles de confidentialité]({{ '/family-plus/confidentialite/' | relative_url }}).

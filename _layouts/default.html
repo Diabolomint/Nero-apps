@@ -38,7 +38,8 @@
       <p class="titre">{{ a.nom }}</p>
       <a href="{{ a.slug | prepend: '/' | append: '/' | relative_url }}">Présentation</a>
       <a href="{{ a.slug | prepend: '/' | append: '/confidentialite/' | relative_url }}">Confidentialité</a>
-      {% if a.slug == 'family-plus' %}<a href="{{ '/family-plus/supprimer-mes-donnees/' | relative_url }}">Supprimer mes données</a>{% endif %}
+      {% if a.slug == 'family-plus' %}<a href="{{ '/family-plus/conditions/' | relative_url }}">Conditions d’utilisation</a>
+      <a href="{{ '/family-plus/supprimer-mes-donnees/' | relative_url }}">Supprimer mes données</a>{% endif %}
     </div>
     {% endfor %}
     <div>
